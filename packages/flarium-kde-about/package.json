@@ -1,0 +1,17 @@
+{
+  "format": 2,
+  "name": "flarium-kde-about",
+  "version": "1.0.0",
+  "release": 1,
+  "arch": [
+    "any"
+  ],
+  "license": "MIT",
+  "maintainer": "OpenFiddles",
+  "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+  "description": "About Flarium window for the KDE Plasma desktop: reads /etc/flarium-build and shows the version block as a Plasma applet, plus its application-menu entry.",
+  "icon": "",
+  "requires": {},
+  "conflicts": [],
+  "provides": []
+}

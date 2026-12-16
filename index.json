@@ -1,0 +1,170 @@
+{
+  "format": 2,
+  "generated_by": "aircake index",
+  "packages": {
+    "flarium-kde-about": {
+      "format": 2,
+      "name": "flarium-kde-about",
+      "version": "1.0.0",
+      "release": 1,
+      "arch": [
+        "any"
+      ],
+      "license": "MIT",
+      "maintainer": "OpenFiddles",
+      "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+      "description": "About Flarium window for the KDE Plasma desktop: reads /etc/flarium-build and shows the version block as a Plasma applet, plus its application-menu entry.",
+      "icon": "",
+      "requires": {},
+      "conflicts": [],
+      "provides": [],
+      "kind": "app",
+      "hardware": {},
+      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-about@main",
+      "path": "packages/flarium-kde-about",
+      "sha256": "19b0ed6678df19d2d7b633f32d8fad57bb62864c2ad6a3087d2cb94074b72167"
+    },
+    "flarium-kde-apps": {
+      "format": 2,
+      "name": "flarium-kde-apps",
+      "version": "1.0.0",
+      "release": 1,
+      "arch": [
+        "any"
+      ],
+      "license": "MIT",
+      "maintainer": "OpenFiddles",
+      "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+      "description": "Meta package for the KDE Plasma desktop and default apps on FlairiumOS (Plasma, KWin, System Settings, Dolphin, Konsole, Kate, Gwenview, Ark, Okular, Spectacle, kdialog, Firefox, xdg-user-dirs). Requires the converted app packages from the main package index.",
+      "icon": "",
+      "requires": {
+        "plasma-desktop": ">=6.3.6",
+        "plasma-workspace": ">=6.3.6",
+        "kwin": ">=6.3.6",
+        "plasma-integration": ">=6.3.6",
+        "plasma-nm": ">=6.3.6",
+        "plasma-pa": ">=6.3.6",
+        "konsole": ">=25.04.2",
+        "dolphin": ">=25.04.2",
+        "systemsettings": ">=6.3.6",
+        "kdialog": ">=25.04.2",
+        "firefox": ">=142.0",
+        "kate": ">=25.04.2",
+        "gwenview": ">=25.04.2",
+        "ark": ">=25.04.2",
+        "okular": ">=25.04.2",
+        "spectacle": ">=6.3.6",
+        "xdg-user-dirs": ">=0.18"
+      },
+      "conflicts": [],
+      "provides": [],
+      "kind": "app",
+      "hardware": {},
+      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-apps@main",
+      "path": "packages/flarium-kde-apps",
+      "sha256": "01e845497ec59781038e6b2969fe43157262ba8c430bdb881c6f5e094c4af93e"
+    },
+    "flarium-kde-desktop": {
+      "format": 2,
+      "name": "flarium-kde-desktop",
+      "version": "2.0.0",
+      "release": 1,
+      "arch": [
+        "any"
+      ],
+      "license": "MIT",
+      "maintainer": "OpenFiddles",
+      "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+      "description": "Flarium KDE Plasma desktop layer for the Full profile: setup window (flarium-setup-window + flarium-setup.qml), choose-desktop, update and Waydroid menu entries. Pulls theme, motion and about. Desktop app binaries (Plasma, Dolphin, Firefox and more) are listed by flarium-kde-apps.",
+      "icon": "",
+      "requires": {
+        "flarium-kde-theme": ">=2.0.0",
+        "flarium-kde-motion": ">=1.1.0",
+        "flarium-kde-about": ">=1.0.0"
+      },
+      "conflicts": [],
+      "provides": [
+        "flarium-desktop-plasma"
+      ],
+      "kind": "app",
+      "hardware": {},
+      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-desktop@main",
+      "path": "packages/flarium-kde-desktop",
+      "sha256": "25c3063387e9c867fa55dc9791b7cd1f6dd1c7f9bd17cb728b4ad0c45ff9dc86"
+    },
+    "flarium-kde-mobile": {
+      "format": 2,
+      "name": "flarium-kde-mobile",
+      "version": "2.0.0",
+      "release": 1,
+      "arch": [
+        "any"
+      ],
+      "license": "MIT",
+      "maintainer": "OpenFiddles",
+      "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+      "description": "Flarium Plasma Mobile desktop layer: Plasma Mobile phone shell QML overrides (status/nav bars, Folio home, recents), mobiletaskswitcher KWin effect, flarium-mobile launcher and first-boot Ember seeding. Needs plasma-mobile from Alpine apk on FlairiumOS.",
+      "icon": "",
+      "requires": {
+        "flarium-kde-theme": ">=2.0.0"
+      },
+      "conflicts": [],
+      "provides": [
+        "flarium-desktop-mobile"
+      ],
+      "kind": "app",
+      "hardware": {},
+      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-mobile@main",
+      "path": "packages/flarium-kde-mobile",
+      "sha256": "2a2e51dc8dcf72ed2178f8965620af28dd16e0ebfc2b5d2b3d263e2fe0f7e23b"
+    },
+    "flarium-kde-motion": {
+      "format": 2,
+      "name": "flarium-kde-motion",
+      "version": "1.1.0",
+      "release": 1,
+      "arch": [
+        "any"
+      ],
+      "license": "MIT",
+      "maintainer": "OpenFiddles",
+      "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+      "description": "Flarium Motion for KDE Plasma: spring window open/close KWin effect (flarium-motion) and QML spring presets. Solid, blur-free; skel kwinrc enables it.",
+      "icon": "",
+      "requires": {},
+      "conflicts": [],
+      "provides": [],
+      "kind": "app",
+      "hardware": {},
+      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-motion@main",
+      "path": "packages/flarium-kde-motion",
+      "sha256": "e13365f7456bc9a26aafd9a3336e9e4311be7bebb8c47c8200d582935011be53"
+    },
+    "flarium-kde-theme": {
+      "format": 2,
+      "name": "flarium-kde-theme",
+      "version": "2.0.0",
+      "release": 1,
+      "arch": [
+        "any"
+      ],
+      "license": "MIT",
+      "maintainer": "OpenFiddles",
+      "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+      "description": "Flarium branding for KDE Plasma Full + Mobile: colour scheme, Ember wallpaper, Plasma desktop theme, ember look-and-feel and panel layout, flarium-ember icons, skel KDE defaults, and the flarium-desktop applier. Moved out of the FlairiumOS image into its own package.",
+      "icon": "",
+      "requires": {
+        "flarium-kde-motion": ">=1.1.0"
+      },
+      "conflicts": [],
+      "provides": [
+        "flarium-plasma-theme"
+      ],
+      "kind": "app",
+      "hardware": {},
+      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-theme@main",
+      "path": "packages/flarium-kde-theme",
+      "sha256": "1d6dfc2d5e1daa28ed3a13cee48c28d01e406722c306572e4038f7aa8ddb2ab3"
+    }
+  }
+}

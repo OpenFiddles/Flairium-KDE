@@ -1,0 +1,17 @@
+{
+  "format": 2,
+  "name": "flarium-kde-motion",
+  "version": "1.1.0",
+  "release": 1,
+  "arch": [
+    "any"
+  ],
+  "license": "MIT",
+  "maintainer": "OpenFiddles",
+  "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+  "description": "Flarium Motion for KDE Plasma: spring window open/close KWin effect (flarium-motion) and QML spring presets. Solid, blur-free; skel kwinrc enables it.",
+  "icon": "",
+  "requires": {},
+  "conflicts": [],
+  "provides": []
+}

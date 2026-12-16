@@ -1,0 +1,17 @@
+plasma-desktop >= 6.3.6
+plasma-workspace >= 6.3.6
+kwin >= 6.3.6
+plasma-integration >= 6.3.6
+plasma-nm >= 6.3.6
+plasma-pa >= 6.3.6
+konsole >= 25.04.2
+dolphin >= 25.04.2
+systemsettings >= 6.3.6
+kdialog >= 25.04.2
+firefox >= 142.0
+kate >= 25.04.2
+gwenview >= 25.04.2
+ark >= 25.04.2
+okular >= 25.04.2
+spectacle >= 6.3.6
+xdg-user-dirs >= 0.18

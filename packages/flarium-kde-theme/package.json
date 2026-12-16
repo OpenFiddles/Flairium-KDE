@@ -1,0 +1,21 @@
+{
+  "format": 2,
+  "name": "flarium-kde-theme",
+  "version": "2.0.0",
+  "release": 1,
+  "arch": [
+    "any"
+  ],
+  "license": "MIT",
+  "maintainer": "OpenFiddles",
+  "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+  "description": "Flarium branding for KDE Plasma Full + Mobile: colour scheme, Ember wallpaper, Plasma desktop theme, ember look-and-feel and panel layout, flarium-ember icons, skel KDE defaults, and the flarium-desktop applier. Moved out of the FlairiumOS image into its own package.",
+  "icon": "",
+  "requires": {
+    "flarium-kde-motion": ">=1.1.0"
+  },
+  "conflicts": [],
+  "provides": [
+    "flarium-plasma-theme"
+  ]
+}

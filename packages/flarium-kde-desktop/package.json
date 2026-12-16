@@ -1,0 +1,23 @@
+{
+  "format": 2,
+  "name": "flarium-kde-desktop",
+  "version": "2.0.0",
+  "release": 1,
+  "arch": [
+    "any"
+  ],
+  "license": "MIT",
+  "maintainer": "OpenFiddles",
+  "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+  "description": "Flarium KDE Plasma desktop layer for the Full profile: setup window (flarium-setup-window + flarium-setup.qml), choose-desktop, update and Waydroid menu entries. Pulls theme, motion and about. Desktop app binaries (Plasma, Dolphin, Firefox and more) are listed by flarium-kde-apps.",
+  "icon": "",
+  "requires": {
+    "flarium-kde-theme": ">=2.0.0",
+    "flarium-kde-motion": ">=1.1.0",
+    "flarium-kde-about": ">=1.0.0"
+  },
+  "conflicts": [],
+  "provides": [
+    "flarium-desktop-plasma"
+  ]
+}

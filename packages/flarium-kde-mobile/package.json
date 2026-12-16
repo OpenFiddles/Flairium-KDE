@@ -1,0 +1,21 @@
+{
+  "format": 2,
+  "name": "flarium-kde-mobile",
+  "version": "2.0.0",
+  "release": 1,
+  "arch": [
+    "any"
+  ],
+  "license": "MIT",
+  "maintainer": "OpenFiddles",
+  "homepage": "https://github.com/OpenFiddles/Flairium-KDE",
+  "description": "Flarium Plasma Mobile desktop layer: Plasma Mobile phone shell QML overrides (status/nav bars, Folio home, recents), mobiletaskswitcher KWin effect, flarium-mobile launcher and first-boot Ember seeding. Needs plasma-mobile from Alpine apk on FlairiumOS.",
+  "icon": "",
+  "requires": {
+    "flarium-kde-theme": ">=2.0.0"
+  },
+  "conflicts": [],
+  "provides": [
+    "flarium-desktop-mobile"
+  ]
+}
