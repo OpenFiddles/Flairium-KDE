@@ -31,5 +31,8 @@
     "xdg-user-dirs": ">=0.18"
   },
   "conflicts": [],
-  "provides": []
+  "provides": [],
+  "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-apps-1.0.0.airp",
+  "sha256": "80eb35acf64bb5f2f611ef1aa235bcf5cbdcc3753b9a287f2368b251815ab22e",
+  "size": 969
 }

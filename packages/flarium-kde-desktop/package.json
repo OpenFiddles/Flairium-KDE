@@ -19,5 +19,8 @@
   "conflicts": [],
   "provides": [
     "flarium-desktop-plasma"
-  ]
+  ],
+  "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-desktop-2.0.0.airp",
+  "sha256": "fc21270733b319f47339035a3c14c0b03701a468f89af6c75cb1aa43a37af54a",
+  "size": 8610
 }

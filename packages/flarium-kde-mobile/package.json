@@ -17,5 +17,8 @@
   "conflicts": [],
   "provides": [
     "flarium-desktop-mobile"
-  ]
+  ],
+  "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-mobile-2.0.0.airp",
+  "sha256": "f6d9640dfc5598990f2e54388cb7f1d84623ed29c45e95fe1817417a4badb4ec",
+  "size": 142519
 }

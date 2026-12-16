@@ -17,5 +17,8 @@
   "conflicts": [],
   "provides": [
     "flarium-plasma-theme"
-  ]
+  ],
+  "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-theme-2.0.0.airp",
+  "sha256": "8239a327306ab9413976d72d624c20ce1a6db186316622f1b9720e7dd531572f",
+  "size": 93918
 }

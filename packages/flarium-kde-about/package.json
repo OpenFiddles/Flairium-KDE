@@ -13,5 +13,8 @@
   "icon": "",
   "requires": {},
   "conflicts": [],
-  "provides": []
+  "provides": [],
+  "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-about-1.0.0.airp",
+  "sha256": "b35b4e983c4e7f8d1716745da1260c4116207841664590b1d8524b0a36e141fe",
+  "size": 3392
 }

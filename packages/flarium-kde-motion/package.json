@@ -13,5 +13,8 @@
   "icon": "",
   "requires": {},
   "conflicts": [],
-  "provides": []
+  "provides": [],
+  "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-motion-1.1.0.airp",
+  "sha256": "eb93d5bb44636cef001f1d6ee61f58bd4a02f260b2cf660bd8b14d75c0d65dac",
+  "size": 6175
 }

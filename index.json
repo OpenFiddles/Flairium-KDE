@@ -20,9 +20,9 @@
       "provides": [],
       "kind": "app",
       "hardware": {},
-      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-about@main",
-      "path": "packages/flarium-kde-about",
-      "sha256": "19b0ed6678df19d2d7b633f32d8fad57bb62864c2ad6a3087d2cb94074b72167"
+      "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-about-1.0.0.airp",
+      "sha256": "b35b4e983c4e7f8d1716745da1260c4116207841664590b1d8524b0a36e141fe",
+      "size": 3392
     },
     "flarium-kde-apps": {
       "format": 2,
@@ -60,9 +60,9 @@
       "provides": [],
       "kind": "app",
       "hardware": {},
-      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-apps@main",
-      "path": "packages/flarium-kde-apps",
-      "sha256": "01e845497ec59781038e6b2969fe43157262ba8c430bdb881c6f5e094c4af93e"
+      "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-apps-1.0.0.airp",
+      "sha256": "80eb35acf64bb5f2f611ef1aa235bcf5cbdcc3753b9a287f2368b251815ab22e",
+      "size": 969
     },
     "flarium-kde-desktop": {
       "format": 2,
@@ -88,9 +88,9 @@
       ],
       "kind": "app",
       "hardware": {},
-      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-desktop@main",
-      "path": "packages/flarium-kde-desktop",
-      "sha256": "25c3063387e9c867fa55dc9791b7cd1f6dd1c7f9bd17cb728b4ad0c45ff9dc86"
+      "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-desktop-2.0.0.airp",
+      "sha256": "fc21270733b319f47339035a3c14c0b03701a468f89af6c75cb1aa43a37af54a",
+      "size": 8610
     },
     "flarium-kde-mobile": {
       "format": 2,
@@ -114,9 +114,9 @@
       ],
       "kind": "app",
       "hardware": {},
-      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-mobile@main",
-      "path": "packages/flarium-kde-mobile",
-      "sha256": "2a2e51dc8dcf72ed2178f8965620af28dd16e0ebfc2b5d2b3d263e2fe0f7e23b"
+      "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-mobile-2.0.0.airp",
+      "sha256": "f6d9640dfc5598990f2e54388cb7f1d84623ed29c45e95fe1817417a4badb4ec",
+      "size": 142519
     },
     "flarium-kde-motion": {
       "format": 2,
@@ -136,9 +136,9 @@
       "provides": [],
       "kind": "app",
       "hardware": {},
-      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-motion@main",
-      "path": "packages/flarium-kde-motion",
-      "sha256": "e13365f7456bc9a26aafd9a3336e9e4311be7bebb8c47c8200d582935011be53"
+      "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-motion-1.1.0.airp",
+      "sha256": "eb93d5bb44636cef001f1d6ee61f58bd4a02f260b2cf660bd8b14d75c0d65dac",
+      "size": 6175
     },
     "flarium-kde-theme": {
       "format": 2,
@@ -162,9 +162,9 @@
       ],
       "kind": "app",
       "hardware": {},
-      "source": "github:OpenFiddles/Flairium-KDE/flarium-kde-theme@main",
-      "path": "packages/flarium-kde-theme",
-      "sha256": "1d6dfc2d5e1daa28ed3a13cee48c28d01e406722c306572e4038f7aa8ddb2ab3"
+      "url": "https://raw.githubusercontent.com/OpenFiddles/Flairium-KDE/main/releases/flarium-kde-theme-2.0.0.airp",
+      "sha256": "8239a327306ab9413976d72d624c20ce1a6db186316622f1b9720e7dd531572f",
+      "size": 93918
     }
   }
 }
